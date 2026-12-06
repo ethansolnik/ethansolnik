@@ -1,6 +1,7 @@
 Math and engineering at Queen's. Quant trading and ML.
 
 - [RITC2025](https://github.com/ethansolnik/RITC2025): 1st place, RITCxSmith 2025. ETF arb with FX and tenders, beta-hedged stat arb
+- [FIAM2026](https://github.com/ethansolnik/FIAM2026): 1st place, McGill-FIAM Asset Management Hackathon 2026. Market-neutral US equities, shorts read from an LLM's sparse-autoencoder features on 8-Ks
 - [HRTAlgoArena](https://github.com/ethansolnik/HRTAlgoArena): 3rd place, Waterloo HRT AlgoArena. Returns from headlines, in-sample Sharpe 3.63
 - [ResearchBrain](https://github.com/ethansolnik/ResearchBrain): hybrid search over a quant paper library with page-cited quotes and an MCP server
 - [PropFirmSim](https://github.com/ethansolnik/PropFirmSim): ranks 284 futures prop firm plans by EV for a strategy
